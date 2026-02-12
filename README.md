@@ -1,2 +1,2 @@
-# lab2webdev-for-shrex
-FUCKING SHREX
+# lab2-webdev-
+Я БОБ 
